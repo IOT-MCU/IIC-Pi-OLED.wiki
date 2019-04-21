@@ -28,7 +28,7 @@ In there you should find a number of example scripts such as :
 * buttons.py
 * image.py
 * shapes.py
-* stats.py
+* stats.py<br>
 These examples can be run using:<br>
 `python shapes.py`<br>
 ![](https://github.com/IOT-MCU/IIC-Pi-OLED/blob/master/picture/0.9%20128x32%20OLED%20v1.0_2.JPG)
