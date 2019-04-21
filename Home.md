@@ -32,11 +32,13 @@ You can refer [here](https://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-
 `sudo python setup.py install`
 ## Example Python Scripts
 `cd examples`
+
 In there you should find a number of example scripts such as :
 * animate.py
 * buttons.py
 * image.py
 * shapes.py
 * stats.py
+
 These examples can be run using :
 `python shapes.py`
