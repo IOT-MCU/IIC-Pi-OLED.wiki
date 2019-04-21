@@ -10,23 +10,33 @@ Just plug your IIC Pi OLED on your pi will ok.
 ![](https://github.com/IOT-MCU/IIC-Pi-OLED/blob/master/picture/0.9%20128x32%20OLED%20v1.0_1.JPG)
 # usage
 ## Update Your Pi and Python
-_sudo apt-get update_
+`sudo apt-get update`
 
-_sudo apt-get upgrade_
+`sudo apt-get upgrade`
 
 and
 
-_sudo pip3 install --upgrade setuptools_
+`sudo pip3 install --upgrade setuptools`
 
 If above doesn't work try
 
-_sudo apt-get install python3-pip_
+`sudo apt-get install python3-pip`
 
 ## Enable I2C Interface
 You can refer [here](https://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/).
-_git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git_
+## Install OLED Python Library
+`git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git`
 
-_cd Adafruit_Python_SSD1306_
+`cd Adafruit_Python_SSD1306`
 
-_sudo python setup.py install_
-
+`sudo python setup.py install`
+## Example Python Scripts
+`cd examples`
+In there you should find a number of example scripts such as :
+* animate.py
+* buttons.py
+* image.py
+* shapes.py
+* stats.py
+These examples can be run using :
+`python shapes.py`
