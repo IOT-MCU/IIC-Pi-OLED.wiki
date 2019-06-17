@@ -19,7 +19,7 @@ and
 `sudo apt-get install python3-pip`<br>
 
 ## 使能 I2C 接口<br>
-你可以参考[https://blog.csdn.net/qq_34163820/article/details/52902567](这里).<br>
+你可以参考[这里](https://blog.csdn.net/qq_34163820/article/details/52902567).<br>
 **注意，请选择启用IIC。**
 然后下载一些必备工具：<br>
 `sudo apt-get install -y python-smbus`<br>
