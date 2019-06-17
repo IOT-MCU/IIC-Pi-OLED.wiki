@@ -11,31 +11,31 @@
 
 # 用法
 更新你的 Pi and Python<br>
-sudo apt-get update<br>
-sudo apt-get upgrade<br>
+`sudo apt-get update`<br>
+`sudo apt-get upgrade`<br>
 and
-sudo pip3 install --upgrade setuptools<br>
+`sudo pip3 install --upgrade setuptools`<br>
 如果上述命令不运行，请尝试下面的命令<br>
-sudo apt-get install python3-pip<br>
+`sudo apt-get install python3-pip`<br>
 
 使能 I2C 接口<br>
 你可以参考这里.<br>
 
 安装 OLED Python 库<br>
-git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git<br>
-cd Adafruit_Python_SSD1306<br>
-sudo python setup.py install<br>
+`git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git`<br>
+`cd Adafruit_Python_SSD1306`<br>
+`sudo python setup.py install`<br>
 
 Python 脚本例程<br>
-cd examples<br>
+`cd examples`<br>
 在examples文件夹里你可以看到以下例子脚本:<br>
 
-animate.py<br>
-buttons.py<br>
-image.py<br>
-shapes.py<br>
-stats.py<br>
+`animate.py`<br>
+`buttons.py`<br>
+`image.py`<br>
+`shapes.py`<br>
+`stats.py`<br>
 这些例子你可以通过下面的命令来运行:<br>
-python shapes.py<br>
+`python shapes.py`<br>
  ![](https://github.com/IOT-MCU/IIC-Pi-OLED/raw/master/picture/0.9%20128x32%20OLED%20v1.0_2.JPG)<br>
 ![](https://github.com/IOT-MCU/IIC-Pi-OLED/raw/master/picture/0.9%20128x32%20OLED%20v1.0_3.JPG)
